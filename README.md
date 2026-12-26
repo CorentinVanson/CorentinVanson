@@ -1,26 +1,18 @@
-<h1 align="center">Hi :wave:, I'm Corentin</h1>
-<h3 align="center">A full stack web developer.</h3>
+![Corentin Vanson — Senior Front-End Developer & AI-Assisted Engineering](./assets/banner.png)
 
-- :muscle: I’m a Senior developper, specialized in web techs
-    - Languages: Typescript and Javascript
-    - Front Stacks: React and Angular 
-    - Back Stacks: Nodejs (ExpressJs, NestJs...)
+Senior Front-End Developer based in Lille, France. I focus on **React, TypeScript & Node.js**, modern web craft, and **AI-assisted software engineering**: custom agent skills, structured Copilot instructions, and practical workflows that ship reliable software faster.
 
-- :love_letter: Very curious and involved in team organization
-    - Agility spirit :hearts:
-    - Already experienced SCRUM, Kanban, Holacratie, mix between those...
+## What I'm working on
 
-- :seedling: Discovery & learning DevOps spirit
-    - Establishement of CI/CD in continous developpement (Kubernetes, GCP, Github Actions)
-    - Worked well with our team!
+| Project | What it is |
+| --- | --- |
+| [RPGMultitool](https://github.com/CorentinVanson/RPGMultitool) · [live](https://rpg-multitool.vercel.app) | Offline-first PWA for running tabletop RPG campaigns, built with custom `.github/copilot-instructions.md` and `.github/skills` agent workflows. |
+| [Héraults de Lambert](https://github.com/CorentinVanson/heraultsdelambert) · [live](https://heraultsdelambert.vercel.app) | Cross-platform React Native / Expo & web app with a Nitro backend. |
 
-<p align="center">
-    <a href="https://git.io/streak-stats"><img src="https://github-readme-streak-stats.herokuapp.com?user=CorentinVanson&theme=dark&hide_border=false&locale=en&date_format=j+M%5B+Y%5D"/></a>
-</p>
+## Core stack
 
-## Socials
+React · React Native · TypeScript · Node.js · Modern CSS / Tailwind · Offline-first PWAs · AI-assisted engineering (Copilot instructions, agent skills)
 
-<p align="center">
-<a href="https://twitter.com/CorentinVanson" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="twitter" height="30" width="40" /></a>
-<a href="https://www.linkedin.com/in/corentin-vanson-8786a0b8/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin" height="30" width="40" /></a>
-</p>
+## Find me elsewhere
+
+[X (@CorentinVanson)](https://x.com/CorentinVanson) · [LinkedIn](https://www.linkedin.com/in/corentin-vanson-8786a0b8/)
