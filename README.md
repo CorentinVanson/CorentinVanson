@@ -2,7 +2,7 @@
 
 Senior Front-End Developer based in Lille, France. I focus on **React, TypeScript & Node.js**, modern web craft, and **AI-assisted software engineering**: custom agent skills, structured Copilot instructions, and practical workflows that ship reliable software faster.
 
-[Portfolio](https://corentin-vanson.apps.grok.bot)
+[Portfolio](https://corentinvanson.github.io)
 
 ## What I'm working on
 
